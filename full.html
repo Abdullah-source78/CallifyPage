@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Callify — sales operations for calling teams</title>
+<meta name="description" content="Callify is one mobile app for your calling team and one portal for you: SIM and WhatsApp call recording, automatic lead assignment and deals with payment proof.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0F172A;background:#FFFFFF}
+a{color:#1E40AF;text-decoration:none}a:hover{color:#1E3A8A}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;letter-spacing:-0.02em}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:15px}
+.btn.solid{background:#1E40AF;color:#FFFFFF}.btn.solid:hover{background:#1E3A8A;color:#FFFFFF}
+.btn.ghost{background:#FFFFFF;color:#0F172A;border:1px solid #CBD5E1}.btn.ghost:hover{border-color:#1E40AF;color:#1E40AF}
+.btn.white{background:#FFFFFF;color:#1E40AF}.btn.white:hover{background:#DBEAFE;color:#1E3A8A}
+.navlinks a{color:#DBEAFE;font-weight:500;font-size:15px;padding:12px 4px}.navlinks a:hover{color:#FFFFFF}
+.btn.line{border:1px solid #93C5FD;color:#FFFFFF}.btn.line:hover{background:#1E3A8A;color:#FFFFFF}
+summary{cursor:pointer;font-weight:600;font-size:17px;padding:18px 0;min-height:24px}
+details{border-bottom:1px solid #E2E8F0}details p{font-size:16px;line-height:1.6;color:#475569;padding:0 0 20px}
+.card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px}
+@media(max-width:760px){.navlinks{display:none!important}.side{display:none!important}}
+.sl{font-size:10px;font-weight:600;letter-spacing:.08em;color:#BFDBFE;padding:12px 10px 4px}
+.si{padding:7px 10px;border-radius:8px;display:flex;justify-content:space-between}.si.on{background:#2563EB;color:#FFFFFF;font-weight:600}
+.th{font-size:11px;font-weight:600;color:#475569;text-transform:uppercase;letter-spacing:.04em}
+.pill{font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.av{width:28px;height:28px;border-radius:50%;background:#DBEAFE;color:#1E40AF;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none}
+.scroll{overflow-x:auto}
+.ph{width:250px;flex:none;border:8px solid #0F172A;border-radius:36px;background:#F1F5F9;padding:20px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 24px 50px rgba(15,23,42,.18);text-align:left}
+.eyebrow{font-size:13px;font-weight:600;color:#1E40AF;text-transform:uppercase;letter-spacing:.08em}
+label{display:block;font-size:13px;font-weight:600;color:#334155;margin-bottom:6px}
+.in{width:100%;box-sizing:border-box;min-height:46px;padding:0 12px;border:1px solid #CBD5E1;border-radius:8px;font-size:15px;font-family:inherit;color:#0F172A;background:#FFFFFF}
+.in:focus{outline:2px solid #2563EB;outline-offset:1px}
+button.btn{border:none;cursor:pointer;font-family:inherit;width:100%}
+</style>
+</head>
+<body>
+<div style="width: 100%; overflow-x: hidden">
+
+<header style="border-bottom: 1px solid #1E3A8A; background: #172554">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; color: #FFFFFF">
+<span style="width: 36px; height: 36px; border-radius: 9px; background: #2563EB; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700">C</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Callify</span>
+</a>
+<nav class="navlinks" style="display: flex; gap: 28px">
+<a href="#core">Calls, leads, deals</a>
+<a href="#features">More features</a>
+<a href="#app">Mobile app</a>
+<a href="#faq">FAQ</a>
+
+</nav>
+<a class="btn white" href="#demo">Book my demo</a>
+</div>
+</header>
+
+<section id="top" style="background: #172554; padding: 80px 0 0">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center">
+<span style="font-size: 13px; font-weight: 600; color: #DBEAFE; background: #1E40AF; padding: 6px 14px; border-radius: 999px">Sales operations for calling teams</span>
+<h1 style="font-size: clamp(38px, 5.8vw, 68px); line-height: 1.04; max-width: 900px; color: #FFFFFF">See every call, lead and deal your sales team handles. No Google Sheets.</h1>
+<p style="font-size: clamp(16px, 1.6vw, 19px); line-height: 1.6; color: #DBEAFE; max-width: 660px">One mobile app for your team, one portal for you. SIM and WhatsApp calls are recorded, leads are assigned automatically, and every deal arrives with payment proof.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+<a class="btn white" href="#demo">Book my demo</a>
+<a class="btn line" href="#core">See what it does</a>
+</div>
+<div style="display: flex; gap: 10px 28px; flex-wrap: wrap; justify-content: center; font-size: 14px; color: #BFDBFE; margin-top: 4px">
+<span>✓ SIM and WhatsApp call recording</span>
+<span>✓ Leads assigned automatically</span>
+<span>✓ Deals approved with proof</span>
+</div>
+</div>
+
+<div class="wrap" style="margin-top: 56px">
+<div role="img" aria-label="Callify dashboard with sample data" style="display: flex; border-radius: 16px 16px 0 0; overflow: hidden; border: 1px solid #1E3A8A; border-bottom: none; background: #F3F4F6; box-shadow: 0 -8px 60px rgba(37,99,235,0.35); text-align: left">
+<div class="side" style="width: 196px; flex: none; background: #1E40AF; padding: 16px 10px; color: #DBEAFE; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 6px 8px">
+<span style="width: 30px; height: 30px; border-radius: 8px; background: #3B82F6; color: #FFFFFF; font-weight: 700; display: flex; align-items: center; justify-content: center">C</span>
+<span><span style="display: block; color: #FFFFFF; font-weight: 700; font-size: 14px">Callify</span><span style="font-size: 11px; color: #BFDBFE">Sales operations</span></span>
+</div>
+<div class="sl">OVERVIEW</div>
+<div class="si">Executive</div><div class="si on">Dashboard</div><div class="si">Analytics</div><div class="si">Leaderboard</div>
+<div class="sl">CALLING</div>
+<div class="si">Calls</div><div class="si">Leads</div>
+<div class="sl">TEAM</div>
+<div class="si">Team</div><div class="si"><span>Attendance</span><span style="background: #3B82F6; color: #FFFFFF; border-radius: 999px; font-size: 10px; padding: 1px 7px">1</span></div><div class="si">Device health</div>
+<div class="sl">SALES</div>
+<div class="si"><span>Deals</span><span style="background: #3B82F6; color: #FFFFFF; border-radius: 999px; font-size: 10px; padding: 1px 7px">2</span></div><div class="si">Refunds</div><div class="si">Rewards</div><div class="si">Marks</div>
+</div>
+<div style="flex: 1; min-width: 0">
+<div style="background: #FFFFFF; border-bottom: 1px solid #E5E7EB; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<div style="background: #F3F4F6; border-radius: 8px; padding: 8px 12px; font-size: 12px; color: #475569; flex: 0 1 300px; white-space: nowrap; overflow: hidden">Search leads, calls, employees ( / )</div>
+<div style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: #334155; white-space: nowrap"><span>Super Admin</span><span class="av" style="background: #0F172A; color: #FFFFFF">SA</span></div>
+</div>
+<div style="padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap">
+<div>
+<div style="font-weight: 700; font-size: 20px">Dashboard</div>
+<div style="font-size: 12px; color: #475569; margin-top: 2px">Calling, sales and attendance · All teams · Today</div>
+</div>
+<div style="display: flex; background: #E5E7EB; border-radius: 8px; padding: 3px; font-size: 12px; font-weight: 600; color: #334155"><span style="background: #FFFFFF; border-radius: 6px; padding: 5px 12px">Daily</span><span style="padding: 5px 12px">Weekly</span><span style="padding: 5px 12px">Monthly</span></div>
+</div>
+<div class="th">Overview</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 10px">
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Total Calls</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #DBEAFE; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">248</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">vs previous day ↑ 12%</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Inbound</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #DCFCE7; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">31</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">13% of calls</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Outbound</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #EDE9FE; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">217</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">87% of calls</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Unique Calls</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #FFEDD5; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">196</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">distinct numbers</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Connection Rate</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #DCFCE7; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">52.8%</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">answered ÷ total</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Avg Duration</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #EDE9FE; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">6m 40s</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">per answered call</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Answered</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #FFEDD5; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">131</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">117 not answered</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Longest Call</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #FEE2E2; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">38m 12s</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">Ayesha</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Marks</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #FFEDD5; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">1</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">0 red · 1 yellow</div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px"><span style="font-size: 12px; color: #475569">Fine Amount</span><span style="width: 22px; height: 22px; border-radius: 6px; background: #EDE9FE; flex: none"></span></div>
+<div style="font-size: 22px; font-weight: 700; margin-top: 6px">PKR 150</div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">from marks in this period</div>
+</div>
+</div>
+<div class="th">Today</div>
+<div class="card" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-radius: 10px">
+<div style="padding: 12px 14px">
+<div style="font-size: 12px; font-weight: 600; color: #334155">Deals to review</div>
+<div style="font-size: 20px; font-weight: 700; margin-top: 4px">2</div>
+<div style="font-size: 11px; color: #475569; margin-top: 2px">waiting to be accepted or rejected</div>
+</div>
+
+<div style="padding: 12px 14px">
+<div style="font-size: 12px; font-weight: 600; color: #334155">Refunds pending</div>
+<div style="font-size: 20px; font-weight: 700; margin-top: 4px">0</div>
+<div style="font-size: 11px; color: #475569; margin-top: 2px">nothing waiting</div>
+</div>
+
+<div style="padding: 12px 14px">
+<div style="font-size: 12px; font-weight: 600; color: #334155">Leave &amp; shift requests</div>
+<div style="font-size: 20px; font-weight: 700; margin-top: 4px">1</div>
+<div style="font-size: 11px; color: #475569; margin-top: 2px">0 leave · 1 shift correction</div>
+</div>
+
+<div style="padding: 12px 14px">
+<div style="font-size: 12px; font-weight: 600; color: #334155">Follow-ups due</div>
+<div style="font-size: 20px; font-weight: 700; margin-top: 4px">36</div>
+<div style="font-size: 11px; color: #475569; margin-top: 2px">Ayesha 14 · Bilal 12 · Usman 10</div>
+</div>
+</div>
+<div class="th">Call activity</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<div class="card" style="flex: 2 1 320px; min-width: 0; padding: 14px; border-radius: 10px">
+<div style="display: flex; justify-content: space-between; gap: 8px"><span style="font-weight: 600; font-size: 14px">Calls by hour</span><span style="font-size: 11px; color: #475569">Peak 11 am · 47 calls</span></div>
+<div style="display: flex; align-items: flex-end; gap: 5px; height: 140px; margin-top: 12px; border-bottom: 1px solid #E5E7EB">
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 6%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 14%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 38%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 100%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 72%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 55%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 30%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 48%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 66%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 58%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 40%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #2563EB; height: 22%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #BFDBFE; height: 10%"></div>
+
+<div style="flex: 1; border-radius: 3px 3px 0 0; background: #BFDBFE; height: 4%"></div>
+</div>
+<div style="display: flex; justify-content: space-between; font-size: 11px; color: #475569; margin-top: 6px"><span>8a</span><span>12p</span><span>4p</span><span>9p</span></div>
+</div>
+<div class="card" style="flex: 1 1 240px; min-width: 0; padding: 14px; border-radius: 10px; display: flex; flex-direction: column; gap: 12px">
+<div><span style="font-weight: 600; font-size: 14px">Outcomes</span><div style="font-size: 11px; color: #475569">248 calls · All teams · Today</div></div>
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #334155"><span>Answered outgoing</span><span><b>108</b> 44%</span></div>
+<div style="height: 6px; border-radius: 3px; background: #E5E7EB; margin-top: 5px"><div style="height: 6px; border-radius: 3px; background: #1E40AF; width: 44%"></div></div>
+</div>
+
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #334155"><span>Answered incoming</span><span><b>23</b> 9%</span></div>
+<div style="height: 6px; border-radius: 3px; background: #E5E7EB; margin-top: 5px"><div style="height: 6px; border-radius: 3px; background: #3B82F6; width: 9%"></div></div>
+</div>
+
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #334155"><span>Missed</span><span><b>12</b> 5%</span></div>
+<div style="height: 6px; border-radius: 3px; background: #E5E7EB; margin-top: 5px"><div style="height: 6px; border-radius: 3px; background: #C2410C; width: 5%"></div></div>
+</div>
+
+<div>
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #334155"><span>Unanswered</span><span><b>105</b> 42%</span></div>
+<div style="height: 6px; border-radius: 3px; background: #E5E7EB; margin-top: 5px"><div style="height: 6px; border-radius: 3px; background: #64748B; width: 42%"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 88px 0">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 21px; line-height: 1.25">"My team won't fill in another tool."</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #475569">They don't have to. Calls log and record themselves from the phone. Leads and deals are in the same app they are already calling from.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 21px; line-height: 1.25">"We close on WhatsApp calls, not SIM."</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #475569">Callify logs and records WhatsApp calls as well as SIM calls, in one list, each linked to its lead.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 21px; line-height: 1.25">"All our leads are in Excel and Google Sheets."</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #475569">Upload the file once. Callify splits the leads across your team and tracks each one to a paid deal.</p>
+</div>
+</div>
+</section>
+
+<section id="core" style="background: #F1F5F9; padding: 96px 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 72px">
+
+<div style="display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span class="eyebrow">Calls</span>
+<h2 style="font-size: clamp(26px, 3vw, 36px); line-height: 1.15">Every call recorded. WhatsApp calls too.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #475569">Most call trackers stop at SIM calls. Callify also syncs the WhatsApp call log and uploads WhatsApp call audio, so the conversations your customers actually pick up are on record.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.9; color: #334155">
+<li>SIM and WhatsApp calls in one list, each linked to its lead</li>
+<li>Play the recording and read the employee's note side by side</li>
+<li>Talk balance: how much of the call was your employee talking</li>
+<li>Outcome tags such as Interested, Not Interested and No Answer</li>
+</ul>
+</div>
+<div class="card" role="img" aria-label="Calls page with sample data" style="flex: 1.5 1 520px; min-width: 0; overflow: hidden">
+<div style="padding: 16px 18px 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap">
+<div><span style="font-weight: 700; font-size: 17px">Calls</span><div style="font-size: 11px; color: #475569">Sample data</div></div>
+<div style="display: flex; background: #E5E7EB; border-radius: 8px; padding: 3px; font-size: 12px; font-weight: 600; color: #334155"><span style="background: #FFFFFF; border-radius: 6px; padding: 5px 10px">All</span><span style="padding: 5px 10px">WhatsApp</span><span style="padding: 5px 10px">SIM</span></div>
+</div>
+<div class="scroll"><div style="min-width: 600px">
+<div class="th" style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; padding: 10px 18px; background: #F8FAFC; border-top: 1px solid #E2E8F0">
+<span>Employee &amp; number</span><span>Status</span><span>Duration</span><span>Recording</span><span>Notes</span>
+</div>
+<div style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; align-items: center; padding: 11px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<div style="display: flex; gap: 10px; align-items: center; min-width: 0">
+<span class="av">A</span>
+<span style="min-width: 0"><span style="display: block; font-weight: 600">Ayesha</span><span style="font-size: 11px; color: #475569">Lead · 0300 •••• 214 · <span style="color: #166534; font-weight: 600">Outgoing</span> · Interested</span></span>
+</div>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Answered</span></span>
+<span style="font-weight: 600">5m 14s</span>
+<span style="color: #1E40AF; font-weight: 600; font-size: 12px">▶ Play</span>
+<span style="color: #475569; font-size: 12px">will confirm later</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; align-items: center; padding: 11px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<div style="display: flex; gap: 10px; align-items: center; min-width: 0">
+<span class="av">B</span>
+<span style="min-width: 0"><span style="display: block; font-weight: 600">Bilal</span><span style="font-size: 11px; color: #475569">Lead · 0321 •••• 087 · <span style="color: #166534; font-weight: 600">Outgoing</span> · WhatsApp</span></span>
+</div>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Answered</span></span>
+<span style="font-weight: 600">12m 31s</span>
+<span style="color: #1E40AF; font-weight: 600; font-size: 12px">▶ Play</span>
+<span style="color: #475569; font-size: 12px">paying on the 5th</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; align-items: center; padding: 11px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<div style="display: flex; gap: 10px; align-items: center; min-width: 0">
+<span class="av">U</span>
+<span style="min-width: 0"><span style="display: block; font-weight: 600">Usman</span><span style="font-size: 11px; color: #475569">Lead · 0333 •••• 560 · <span style="color: #166534; font-weight: 600">Incoming</span> </span></span>
+</div>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Answered</span></span>
+<span style="font-weight: 600">10m 45s</span>
+<span style="color: #1E40AF; font-weight: 600; font-size: 12px">▶ Play</span>
+<span style="color: #475569; font-size: 12px">wants the full plan</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; align-items: center; padding: 11px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<div style="display: flex; gap: 10px; align-items: center; min-width: 0">
+<span class="av">M</span>
+<span style="min-width: 0"><span style="display: block; font-weight: 600">Maryam</span><span style="font-size: 11px; color: #475569">Lead · 0345 •••• 931 · <span style="color: #166534; font-weight: 600">Outgoing</span> </span></span>
+</div>
+<span><span class="pill" style="color: #334155; background: #E2E8F0">No Answer</span></span>
+<span style="font-weight: 600">—</span>
+<span style="color: #64748B; font-weight: 600; font-size: 12px">—</span>
+<span style="color: #475569; font-size: 12px">no answer</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; align-items: center; padding: 11px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<div style="display: flex; gap: 10px; align-items: center; min-width: 0">
+<span class="av">A</span>
+<span style="min-width: 0"><span style="display: block; font-weight: 600">Ayesha</span><span style="font-size: 11px; color: #475569">Lead · 0312 •••• 402 · <span style="color: #166534; font-weight: 600">Incoming</span> </span></span>
+</div>
+<span><span class="pill" style="color: #9A3412; background: #FFEDD5">Missed</span></span>
+<span style="font-weight: 600">—</span>
+<span style="color: #64748B; font-weight: 600; font-size: 12px">—</span>
+<span style="color: #475569; font-size: 12px">Add note</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 2.4fr 1fr 0.8fr 0.9fr 1.5fr; gap: 10px; align-items: center; padding: 11px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<div style="display: flex; gap: 10px; align-items: center; min-width: 0">
+<span class="av">D</span>
+<span style="min-width: 0"><span style="display: block; font-weight: 600">Daniyal</span><span style="font-size: 11px; color: #475569">Lead · 0301 •••• 776 · <span style="color: #166534; font-weight: 600">Outgoing</span> · WhatsApp</span></span>
+</div>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Answered</span></span>
+<span style="font-weight: 600">7m 08s</span>
+<span style="color: #1E40AF; font-weight: 600; font-size: 12px">▶ Play</span>
+<span style="color: #475569; font-size: 12px">call back Friday</span>
+</div>
+</div></div>
+</div>
+</div>
+
+<div style="display: flex; gap: 48px; flex-wrap: wrap-reverse; align-items: center">
+<div class="card" role="img" aria-label="Leads page with sample data" style="flex: 1.5 1 520px; min-width: 0; overflow: hidden">
+<div style="padding: 16px 18px 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap">
+<div><span style="font-weight: 700; font-size: 17px">Leads</span><div style="font-size: 11px; color: #475569">Sample data · last sheet processed today, 10:56 am</div></div>
+<div style="display: flex; gap: 6px"><span class="pill" style="background: #DBEAFE; color: #1E40AF; padding: 7px 12px">Upload sheet</span><span class="pill" style="background: #1E40AF; color: #FFFFFF; padding: 7px 12px">+ Add lead</span></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 8px; padding: 0 18px 14px">
+<div style="border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px"><div style="font-size: 11px; color: #475569">New</div><div style="font-size: 19px; font-weight: 700">412</div></div>
+
+<div style="border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px"><div style="font-size: 11px; color: #475569">In pipeline</div><div style="font-size: 19px; font-weight: 700">1,286</div></div>
+
+<div style="border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px"><div style="font-size: 11px; color: #475569">Follow-ups due</div><div style="font-size: 19px; font-weight: 700">36</div></div>
+
+<div style="border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px"><div style="font-size: 11px; color: #475569">Closed &amp; paid</div><div style="font-size: 19px; font-weight: 700">94</div></div>
+
+<div style="border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px"><div style="font-size: 11px; color: #475569">Repeat leads</div><div style="font-size: 19px; font-weight: 700">58</div></div>
+</div>
+<div class="scroll"><div style="min-width: 640px">
+<div class="th" style="display: grid; grid-template-columns: 1.5fr 0.8fr 1fr 2fr 0.7fr 1.5fr; gap: 10px; padding: 10px 18px; background: #F8FAFC; border-top: 1px solid #E2E8F0">
+<span>Contact</span><span>Network</span><span>Assigned</span><span>Status</span><span>Talk</span><span>Discussion</span>
+</div>
+<div style="display: grid; grid-template-columns: 1.5fr 0.8fr 1fr 2fr 0.7fr 1.5fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Kamran Ali</span><span style="font-size: 11px; color: #475569">0300 •••• 214</span></span>
+<span><span class="pill" style="color: #991B1B; background: #FEE2E2">Jazz</span></span>
+<span style="font-weight: 500">Ayesha</span>
+<span style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start"><span class="pill" style="color: #5B21B6; background: #EDE9FE">Stage 3</span><span class="pill" style="color: #166534; background: #DCFCE7">Called today, 11:46 · Answered 5m</span></span>
+<span style="font-weight: 600">12m</span>
+<span style="color: #475569; font-size: 12px">will confirm tomorrow</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 0.8fr 1fr 2fr 0.7fr 1.5fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Nida Farooq</span><span style="font-size: 11px; color: #475569">0345 •••• 931</span></span>
+<span><span class="pill" style="color: #1E40AF; background: #DBEAFE">Telenor</span></span>
+<span style="font-weight: 500">Bilal</span>
+<span style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start"><span class="pill" style="color: #5B21B6; background: #EDE9FE">Stage 1</span><span class="pill" style="color: #9A3412; background: #FFEDD5">Called today, 10:20 · Not answered</span></span>
+<span style="font-weight: 600">—</span>
+<span style="color: #475569; font-size: 12px">—</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 0.8fr 1fr 2fr 0.7fr 1.5fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Saqib Mehmood</span><span style="font-size: 11px; color: #475569">0333 •••• 560</span></span>
+<span><span class="pill" style="color: #9A3412; background: #FFEDD5">Ufone</span></span>
+<span style="font-weight: 500">Usman</span>
+<span style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start"><span class="pill" style="color: #5B21B6; background: #EDE9FE">Stage 4</span><span class="pill" style="color: #9A3412; background: #FFEDD5">Follow-up due today</span></span>
+<span style="font-weight: 600">28m</span>
+<span style="color: #475569; font-size: 12px">asked for partial payment</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 0.8fr 1fr 2fr 0.7fr 1.5fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Hina Tariq</span><span style="font-size: 11px; color: #475569">0312 •••• 402</span></span>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Zong</span></span>
+<span style="font-weight: 500">Maryam</span>
+<span style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start"><span class="pill" style="color: #5B21B6; background: #EDE9FE">New</span><span class="pill" style="color: #334155; background: #E2E8F0">Not yet called · waiting 18 min</span></span>
+<span style="font-weight: 600">—</span>
+<span style="color: #475569; font-size: 12px">—</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 0.8fr 1fr 2fr 0.7fr 1.5fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Faisal Raza</span><span style="font-size: 11px; color: #475569">0301 •••• 776</span></span>
+<span><span class="pill" style="color: #991B1B; background: #FEE2E2">Jazz</span></span>
+<span style="font-weight: 500">Daniyal</span>
+<span style="display: flex; flex-direction: column; gap: 4px; align-items: flex-start"><span class="pill" style="color: #5B21B6; background: #EDE9FE">Closed</span><span class="pill" style="color: #166534; background: #DCFCE7">Paid full · deal accepted</span></span>
+<span style="font-weight: 600">41m</span>
+<span style="color: #475569; font-size: 12px">joined after webinar</span>
+</div>
+</div></div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span class="eyebrow">Leads</span>
+<h2 style="font-size: clamp(26px, 3vw, 36px); line-height: 1.15">Leads go straight to the right person's phone.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #475569">Upload an Excel file, or let leads flow in from your ads and webinars. Callify shares them out and shows you who was called, how fast, and what was said.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.9; color: #334155">
+<li>Automatic split: evenly, by phone network, or by Gold, Silver and Bronze tier</li>
+<li>Stages 1 to 4, follow-up dates and phone reminders for the next follow-ups</li>
+<li>Response time: see which leads waited over 30 minutes for a first call</li>
+<li>Repeat leads and already-enrolled customers are flagged</li>
+</ul>
+<div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 13px; color: #334155"><span style="font-weight: 600">Leads in from:</span>
+<span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">Excel sheet</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">Meta</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">TikTok</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">Google</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">LinkedIn</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">Zoom webinars</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">Website form</span><span class="pill" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155">Webhook</span>
+</div>
+</div>
+</div>
+
+<div style="display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span class="eyebrow">Deals</span>
+<h2 style="font-size: clamp(26px, 3vw, 36px); line-height: 1.15">No sale counts until you approve it.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #475569">Employees submit a deal from the phone with payment screenshots. Callify attaches the calls made to that customer, so you can check the proof and listen before accepting.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.9; color: #334155">
+<li>Full payment, partial payment and upgrade deals</li>
+<li>Accept, reject or flag as disputed or fake</li>
+<li>Refunds tracked against revenue</li>
+<li>Download a deal's screenshots and recordings as one zip</li>
+</ul>
+</div>
+<div class="card" role="img" aria-label="Deals page with sample data" style="flex: 1.5 1 520px; min-width: 0; overflow: hidden">
+<div style="padding: 16px 18px 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap">
+<div><span style="font-weight: 700; font-size: 17px">Deals</span><div style="font-size: 11px; color: #475569">Sales submitted by the team for approval · sample data</div></div>
+<div style="display: flex; background: #E5E7EB; border-radius: 8px; padding: 3px; font-size: 12px; font-weight: 600; color: #334155"><span style="padding: 5px 10px">Pending 2</span><span style="background: #FFFFFF; border-radius: 6px; padding: 5px 10px">Accepted</span><span style="padding: 5px 10px">Rejected</span><span style="padding: 5px 10px">Flagged</span></div>
+</div>
+<div class="scroll"><div style="min-width: 620px">
+<div class="th" style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr 0.9fr; gap: 10px; padding: 10px 18px; background: #F8FAFC; border-top: 1px solid #E2E8F0">
+<span>Client</span><span>Employee</span><span>Type</span><span>Amount</span><span>Evidence</span><span>Status</span>
+</div>
+<div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr 0.9fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Faisal Raza</span><span style="font-size: 11px; color: #475569">0301 •••• 776</span></span>
+<span>Daniyal</span>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Full payment</span></span>
+<span style="font-weight: 700">PKR 24,700</span>
+<span style="font-size: 12px; color: #334155">4 screenshots · 3 calls</span>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Accepted</span></span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr 0.9fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Saqib Mehmood</span><span style="font-size: 11px; color: #475569">0333 •••• 560</span></span>
+<span>Usman</span>
+<span><span class="pill" style="color: #9A3412; background: #FFEDD5">Partial</span></span>
+<span style="font-weight: 700">PKR 5,000</span>
+<span style="font-size: 12px; color: #334155">1 screenshot · 2 calls</span>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Accepted</span></span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr 0.9fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Kamran Ali</span><span style="font-size: 11px; color: #475569">0300 •••• 214</span></span>
+<span>Ayesha</span>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Full payment</span></span>
+<span style="font-weight: 700">PKR 24,700</span>
+<span style="font-size: 12px; color: #334155">2 screenshots · 3 calls</span>
+<span><span class="pill" style="color: #9A3412; background: #FFEDD5">Pending</span></span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr 0.9fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Rabia Aslam</span><span style="font-size: 11px; color: #475569">0321 •••• 087</span></span>
+<span>Bilal</span>
+<span><span class="pill" style="color: #5B21B6; background: #EDE9FE">Upgrade</span></span>
+<span style="font-weight: 700">PKR 10,000</span>
+<span style="font-size: 12px; color: #334155">3 screenshots · 1 call</span>
+<span><span class="pill" style="color: #166534; background: #DCFCE7">Accepted</span></span>
+</div>
+
+<div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr 1.2fr 0.9fr; gap: 10px; align-items: center; padding: 10px 18px; border-top: 1px solid #E2E8F0; font-size: 13px">
+<span><span style="display: block; font-weight: 600">Omer Sheikh</span><span style="font-size: 11px; color: #475569">0345 •••• 119</span></span>
+<span>Maryam</span>
+<span><span class="pill" style="color: #9A3412; background: #FFEDD5">Partial</span></span>
+<span style="font-weight: 700">PKR 5,000</span>
+<span style="font-size: 12px; color: #334155">1 screenshot · 0 calls</span>
+<span><span class="pill" style="color: #991B1B; background: #FEE2E2">Flagged</span></span>
+</div>
+</div></div>
+</div>
+</div>
+
+
+</div>
+</section>
+
+<section id="app" style="padding: 96px 0">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 40px; text-align: center">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: center; max-width: 720px">
+<span class="eyebrow">One mobile app</span>
+<h2 style="font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1">Calls, leads and deals live in the same app.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #475569">Your employee opens Callify on their Android phone, sees today's leads, calls them, and submits the sale. Nothing is copied into a sheet afterwards.</p>
+</div>
+<div role="img" aria-label="Illustration of the Callify mobile app: leads, calls and deal screens" style="display: flex; gap: 28px; flex-wrap: wrap; justify-content: center">
+<div class="ph">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 700; font-size: 16px">My leads</span><span class="pill" style="color: #9A3412; background: #FFEDD5">13 follow-ups</span></div>
+<div class="card" style="padding: 12px; border-radius: 12px">
+<div style="display: flex; justify-content: space-between; gap: 6px"><span style="font-weight: 600; font-size: 13px">Kamran Ali</span><span class="pill" style="color: #5B21B6; background: #EDE9FE">Stage 3</span></div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">Follow-up today · will confirm</div>
+<div style="display: flex; gap: 6px; margin-top: 10px"><span style="flex: 1; text-align: center; background: #1E40AF; color: #FFFFFF; border-radius: 8px; padding: 7px 0; font-size: 12px; font-weight: 600">Call</span><span style="flex: 1; text-align: center; background: #DCFCE7; color: #166534; border-radius: 8px; padding: 7px 0; font-size: 12px; font-weight: 600">WhatsApp</span></div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 12px">
+<div style="display: flex; justify-content: space-between; gap: 6px"><span style="font-weight: 600; font-size: 13px">Hina Tariq</span><span class="pill" style="color: #5B21B6; background: #EDE9FE">New</span></div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">Assigned 18 min ago · not called</div>
+<div style="display: flex; gap: 6px; margin-top: 10px"><span style="flex: 1; text-align: center; background: #1E40AF; color: #FFFFFF; border-radius: 8px; padding: 7px 0; font-size: 12px; font-weight: 600">Call</span><span style="flex: 1; text-align: center; background: #DCFCE7; color: #166534; border-radius: 8px; padding: 7px 0; font-size: 12px; font-weight: 600">WhatsApp</span></div>
+</div>
+
+<div class="card" style="padding: 12px; border-radius: 12px">
+<div style="display: flex; justify-content: space-between; gap: 6px"><span style="font-weight: 600; font-size: 13px">Saqib Mehmood</span><span class="pill" style="color: #5B21B6; background: #EDE9FE">Stage 4</span></div>
+<div style="font-size: 11px; color: #475569; margin-top: 3px">Asked for partial payment</div>
+<div style="display: flex; gap: 6px; margin-top: 10px"><span style="flex: 1; text-align: center; background: #1E40AF; color: #FFFFFF; border-radius: 8px; padding: 7px 0; font-size: 12px; font-weight: 600">Call</span><span style="flex: 1; text-align: center; background: #DCFCE7; color: #166534; border-radius: 8px; padding: 7px 0; font-size: 12px; font-weight: 600">WhatsApp</span></div>
+</div>
+</div>
+<div class="ph">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 700; font-size: 16px">My calls</span><span class="pill" style="color: #166534; background: #DCFCE7">On shift</span></div>
+<div style="background: #1E40AF; color: #FFFFFF; border-radius: 14px; padding: 14px"><div style="font-size: 11px; color: #DBEAFE">Today</div><div style="font-size: 28px; font-weight: 700">35 calls</div><div style="font-size: 11px; color: #DBEAFE">1h 02m talk time · 16 answered</div></div>
+<div class="card" style="padding: 10px 12px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span><span style="display: block; font-weight: 600; font-size: 13px">Kamran Ali</span><span style="font-size: 11px; color: #475569">Outgoing · SIM · 5m 14s</span></span>
+<span style="font-size: 11px; font-weight: 600; color: #166534">Recorded</span>
+</div>
+
+<div class="card" style="padding: 10px 12px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span><span style="display: block; font-weight: 600; font-size: 13px">Rabia Aslam</span><span style="font-size: 11px; color: #475569">Outgoing · WhatsApp · 12m 31s</span></span>
+<span style="font-size: 11px; font-weight: 600; color: #166534">Recorded</span>
+</div>
+
+<div class="card" style="padding: 10px 12px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span><span style="display: block; font-weight: 600; font-size: 13px">Nida Farooq</span><span style="font-size: 11px; color: #475569">Outgoing · SIM</span></span>
+<span style="font-size: 11px; font-weight: 600; color: #475569">No answer</span>
+</div>
+
+<div class="card" style="padding: 10px 12px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span><span style="display: block; font-weight: 600; font-size: 13px">Hina Tariq</span><span style="font-size: 11px; color: #475569">Incoming · SIM</span></span>
+<span style="font-size: 11px; font-weight: 600; color: #9A3412">Missed</span>
+</div>
+</div>
+<div class="ph">
+<span style="font-weight: 700; font-size: 16px">New deal</span>
+<div class="card" style="padding: 10px 12px; border-radius: 12px"><div style="font-size: 11px; color: #475569">Client</div><div style="font-weight: 600; font-size: 13px">Kamran Ali · 0300 •••• 214</div></div>
+<div style="display: flex; gap: 6px"><span style="flex: 1; text-align: center; background: #1E40AF; color: #FFFFFF; border-radius: 8px; padding: 8px 0; font-size: 12px; font-weight: 600">Full payment</span><span style="flex: 1; text-align: center; background: #FFFFFF; border: 1px solid #CBD5E1; color: #334155; border-radius: 8px; padding: 8px 0; font-size: 12px; font-weight: 600">Partial</span></div>
+<div class="card" style="padding: 10px 12px; border-radius: 12px"><div style="font-size: 11px; color: #475569">Amount (PKR)</div><div style="font-weight: 700; font-size: 18px">24,700</div></div>
+<div class="card" style="padding: 10px 12px; border-radius: 12px"><div style="font-size: 11px; color: #475569">Payment screenshots</div><div style="display: flex; gap: 6px; margin-top: 6px"><span style="width: 44px; height: 44px; border-radius: 8px; background: #DBEAFE"></span><span style="width: 44px; height: 44px; border-radius: 8px; background: #DBEAFE"></span><span style="width: 44px; height: 44px; border-radius: 8px; border: 1px dashed #64748B; display: flex; align-items: center; justify-content: center; color: #475569; font-weight: 700">+</span></div></div>
+<div style="font-size: 11px; color: #475569">3 calls to this client will be attached</div>
+<div style="background: #0F172A; color: #FFFFFF; border-radius: 12px; padding: 13px; text-align: center; font-weight: 600; font-size: 14px">Submit for approval</div>
+</div>
+</div>
+<div style="font-size: 12px; color: #475569">Illustration with sample data</div>
+</div>
+</section>
+
+<section id="features" style="padding: 0 0 96px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px">
+<span class="eyebrow">Also built in</span>
+<h2 style="font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1">Everything around the calls, too.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #475569">Attendance, performance and reporting run on the same data, so nothing is typed twice.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>
+<h3 style="font-size: 18px">Day report</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">Per-employee totals for the day, including calls that were not recorded or failed to upload.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"></circle><path d="M2 21a7 7 0 0 1 14 0M17 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6"></path></svg>
+<h3 style="font-size: 18px">Admins and roles</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">Super admin, admin and sub admin access, and you choose who can open the revenue pages.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M8 16v-5M13 16V7M18 16v-8"></path></svg>
+<h3 style="font-size: 18px">Analytics</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">Answer rate, talk time, calls by hour and employee comparison — daily, weekly or monthly.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>
+<h3 style="font-size: 18px">Executive overview</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">Net revenue, month-end forecast, conversion rate, refund rate and the lead-to-sale funnel.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"></path></svg>
+<h3 style="font-size: 18px">Attendance and shifts</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">Sign-ins checked against the office location, late arrivals flagged, leave and shift requests in one queue.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"></path></svg>
+<h3 style="font-size: 18px">Switch features on or off</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">Rewards, marks, refunds, recordings and more are toggles. Changes reach every phone within a minute.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"></path></svg>
+<h3 style="font-size: 18px">Leaderboard, rewards and marks</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">A live score from calls, talk time and sales. Reward tiers for good days, yellow and red marks for missed targets.</p>
+</div>
+<div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>
+<h3 style="font-size: 18px">Device health</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #475569">See which team phones are syncing, which app version they run, and what needs fixing.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="clients" style="padding: 0 0 96px">
+<div class="wrap">
+<div class="card" style="padding: 40px; display: flex; gap: 24px; flex-wrap: wrap; align-items: center; justify-content: space-between; background: #F8FAFC">
+<p style="flex: 1 1 320px; font-size: 18px; line-height: 1.5; color: #334155">Callify runs every working day for the sales teams of</p>
+<div style="display: flex; gap: 32px; flex-wrap: wrap; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">
+<span>Saad Rashid</span>
+<span>Dr Hina Sikander</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="padding: 0 0 96px">
+<div class="wrap" style="display: flex; gap: 48px; flex-wrap: wrap">
+<h2 style="flex: 1 1 280px; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.1">Questions managers ask first</h2>
+<div style="flex: 2 1 480px; min-width: 0; border-top: 1px solid #E2E8F0">
+<details open><summary>Does it track WhatsApp calls too?</summary><p>Yes. SIM calls and WhatsApp calls are logged in the same list, and you can filter by either.</p></details>
+<details><summary>Which phones does the app run on?</summary><p>Android. The Device health page shows you which phones are syncing and which need attention.</p></details>
+<details><summary>Are WhatsApp calls recorded as well?</summary><p>Yes. Callify uploads audio for both SIM and WhatsApp calls, and you play it from the call list next to the employee's note.</p></details>
+<details><summary>Do we still need Google Sheets for leads?</summary><p>No. Upload your Excel file once, or connect Meta, TikTok, Google, LinkedIn, Zoom webinars or your website form, and leads are assigned inside Callify.</p></details>
+<details><summary>Can I get the data out?</summary><p>Yes. Calls, shifts, deals and fines export as CSV or PDF for any day, week or month.</p></details>
+<details><summary>We have more than one team. Does that work?</summary><p>Yes. Staff are grouped into teams, and every page can be filtered by team or by employee.</p></details>
+</div>
+</div>
+</section>
+
+<section id="demo" style="background: #172554; color: #FFFFFF; padding: 88px 0">
+<div class="wrap" style="display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="font-size: clamp(28px, 4vw, 46px); line-height: 1.1">Get a live demo of Callify.</h2>
+<p style="font-size: 17px; line-height: 1.6; color: #DBEAFE">We walk you through calls, leads and deals on a real account, then set it up for your team.</p>
+<p style="font-size: 15px; line-height: 1.6; color: #BFDBFE">Prefer email? <a href="mailto:sales@pixolabsolutions.com" style="color: #FFFFFF">sales@pixolabsolutions.com</a></p>
+</div>
+<form id="demoForm" class="card" style="flex: 1 1 340px; max-width: 440px; min-width: 0; padding: 28px; display: flex; flex-direction: column; gap: 16px; color: #0F172A">
+<div><label for="fullName">Your name</label><input class="in" id="fullName" name="fullName" type="text" autocomplete="name" required></div>
+<div><label for="whatsapp">WhatsApp number</label><input class="in" id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="03xx xxxxxxx" required></div>
+<div><label for="business">Business name</label><input class="in" id="business" name="business" type="text" autocomplete="organization" required></div>
+<div><label for="teamSize">People on your calling team</label>
+<select class="in" id="teamSize" name="teamSize" required>
+<option value="1-5">1 to 5</option>
+<option value="6-15">6 to 15</option>
+<option value="16-40">16 to 40</option>
+<option value="40+">More than 40</option>
+</select></div>
+<button class="btn solid" type="submit">Book my demo</button>
+<p id="sent" hidden role="status" style="font-size: 14px; line-height: 1.5; color: #166534; background: #DCFCE7; border-radius: 8px; padding: 10px 12px">Your email app is opening with these details. Press send and we will be in touch.</p>
+
+<p style="font-size: 13px; line-height: 1.5; color: #475569">We ask for your WhatsApp number so we can send your demo time there. By submitting you agree to our <a href="#legal">Privacy Policy</a>.</p>
+</form>
+</div>
+</section>
+
+<footer id="legal" style="padding: 28px 0; background: #0F172A; color: #CBD5E1; font-size: 14px">
+<div class="wrap" style="display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap">
+<span>© 2026 Callify · Built and run by PixoLab Solutions</span>
+<span style="display: flex; gap: 20px; flex-wrap: wrap"><a href="#legal" style="color: #CBD5E1">Privacy Policy</a><a href="#legal" style="color: #CBD5E1">Terms</a></span>
+</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  var form = document.getElementById('demoForm');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    var body = 'Name: ' + f.fullName.value + '\nWhatsApp: ' + f.whatsapp.value + '\nBusiness: ' + f.business.value + '\nCalling team size: ' + f.teamSize.value;
+    document.getElementById('sent').hidden = false;
+    window.location.href = 'mailto:sales@pixolabsolutions.com?subject=' + encodeURIComponent('Callify demo request') + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
